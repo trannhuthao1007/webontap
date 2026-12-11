@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ôn thi trắc nghiệm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Ôn thi trắc nghiệm</h1></header>
+  <main id="app">
+
+    <!-- Màn 1: chọn môn -->
+    <section id="screen-home">
+      <h2>Chọn môn học</h2>
+      <div id="subject-list"></div>
+    </section>
+
+    <!-- Màn 2: chọn lớp -->
+    <section id="screen-grades" hidden>
+      <button id="btn-back-home" class="back">← Quay lại</button>
+      <h2 id="grade-title"></h2>
+      <div id="grade-list"></div>
+    </section>
+
+    <!-- Màn 3: chọn bộ đề -->
+    <section id="screen-sets" hidden>
+      <button id="btn-back-grades" class="back">← Quay lại</button>
+      <h2 id="set-title"></h2>
+      <div id="set-list"></div>
+    </section>
+
+    <!-- Màn 4: làm bài -->
+    <section id="screen-quiz" hidden>
+      <button id="btn-quit" class="back">← Thoát</button>
+      <p id="breadcrumb"></p>
+      <p id="timer"></p>
+      <p id="progress"></p>
+      <h2 id="question"></h2>
+      <div id="options"></div>
+      <p id="explain"></p>
+      <button id="btn-next" hidden>Câu tiếp</button>
+    </section>
+
+    <!-- Màn 5: kết quả -->
+    <section id="screen-result" hidden>
+      <h2>Kết quả</h2>
+      <p id="score"></p>
+      <p id="time-used"></p>
+      <button id="btn-retry">Làm lại bộ đề này</button>
+      <button id="btn-home">Về trang chủ</button>
+    </section>
+
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

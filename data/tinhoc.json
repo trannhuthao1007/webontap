@@ -1,0 +1,691 @@
+[
+    {
+      "topic": "Bài 1. Thông tin và dữ liệu",
+      "level": 1,
+      "question": "Thông tin là gì?",
+      "options": [
+        "Những gì đem lại hiểu biết cho con người về thế giới xung quanh và về chính mình",
+        "Chỉ là các con số",
+        "Chỉ là chữ viết trên giấy",
+        "Các thiết bị điện tử"
+      ],
+      "answer": 0,
+      "explain": "Thông tin là những gì đem lại hiểu biết cho con người về thế giới xung quanh và về chính bản thân mình."
+    },
+    {
+      "topic": "Bài 1. Thông tin và dữ liệu",
+      "level": 1,
+      "question": "Dữ liệu trong máy tính là gì?",
+      "options": [
+        "Tên các thiết bị của máy tính",
+        "Thông tin được lưu giữ trong máy tính",
+        "Chương trình điều khiển máy tính",
+        "Các thiết bị dùng để nhập thông tin"
+      ],
+      "answer": 1,
+      "explain": "Dữ liệu là thông tin được lưu giữ trong máy tính."
+    },
+    {
+      "topic": "Bài 1. Thông tin và dữ liệu",
+      "level": 1,
+      "question": "Trường hợp nào sau đây em nhận được thông tin?",
+      "options": [
+        "Chiếc bút nằm trong cặp",
+        "Một quyển vở trắng chưa viết",
+        "Nhìn ra cửa sổ thấy trời đang mưa",
+        "Tắt đèn đi ngủ"
+      ],
+      "answer": 2,
+      "explain": "Nhìn thấy trời mưa giúp em biết thời tiết hiện tại, đó là thông tin."
+    },
+    {
+      "topic": "Bài 1. Thông tin và dữ liệu",
+      "level": 1,
+      "question": "Ba dạng thông tin cơ bản mà con người thường dùng là gì?",
+      "options": [
+        "Văn bản, hình ảnh, âm thanh",
+        "Chữ cái, con số, ký hiệu",
+        "Màu sắc, hình dạng, kích thước",
+        "Tin tức, quảng cáo, thư từ"
+      ],
+      "answer": 0,
+      "explain": "Ba dạng thông tin cơ bản là văn bản, hình ảnh và âm thanh."
+    },
+    {
+      "topic": "Bài 1. Thông tin và dữ liệu",
+      "level": 1,
+      "question": "Trường hợp nào sau đây là dữ liệu được lưu trong máy tính?",
+      "options": [
+        "Cơn gió thổi ngoài cửa sổ",
+        "Tiếng trống báo giờ ra chơi",
+        "Một bức ảnh lưu trong máy tính",
+        "Đèn giao thông đang đỏ"
+      ],
+      "answer": 2,
+      "explain": "Dữ liệu là thông tin được lưu giữ trong máy tính, ví dụ như một tệp ảnh."
+    },
+    {
+      "topic": "Bài 1. Thông tin và dữ liệu",
+      "level": 2,
+      "question": "Thông tin hữu ích cần có đặc điểm nào sau đây?",
+      "options": [
+        "Càng dài càng tốt",
+        "Chính xác và kịp thời",
+        "Chỉ cần có hình ảnh",
+        "Không cần kiểm chứng"
+      ],
+      "answer": 1,
+      "explain": "Thông tin hữu ích phải chính xác và kịp thời để giúp ta quyết định đúng."
+    },
+    {
+      "topic": "Bài 1. Thông tin và dữ liệu",
+      "level": 1,
+      "question": "Thông tin giúp con người điều gì?",
+      "options": [
+        "Có hiểu biết để đưa ra quyết định và hành động phù hợp",
+        "Tự động làm thay mọi việc",
+        "Làm máy tính chạy nhanh hơn",
+        "Thay thế các thiết bị điện tử"
+      ],
+      "answer": 0,
+      "explain": "Thông tin đem lại hiểu biết để con người quyết định và hành động phù hợp."
+    },
+    {
+      "topic": "Bài 2. Xử lí thông tin",
+      "level": 1,
+      "question": "Quá trình xử lí thông tin của máy tính gồm các bước theo thứ tự nào?",
+      "options": [
+        "Nhập, xử lí, xuất",
+        "Xử lí, nhập, xuất",
+        "Xuất, nhập, xử lí",
+        "Nhập, xuất, xử lí"
+      ],
+      "answer": 0,
+      "explain": "Quá trình xử lí thông tin gồm ba bước: nhập (input), xử lí, xuất (output)."
+    },
+    {
+      "topic": "Bài 2. Xử lí thông tin",
+      "level": 1,
+      "question": "Thông tin đưa vào máy tính để xử lí được gọi là gì?",
+      "options": [
+        "Thông tin ra",
+        "Kết quả xử lí",
+        "Chương trình",
+        "Thông tin vào"
+      ],
+      "answer": 3,
+      "explain": "Thông tin đưa vào máy tính để xử lí gọi là thông tin vào (input)."
+    },
+    {
+      "topic": "Bài 2. Xử lí thông tin",
+      "level": 1,
+      "question": "Thiết bị nào sau đây là thiết bị vào?",
+      "options": [
+        "Màn hình",
+        "Máy in",
+        "Bàn phím",
+        "Loa"
+      ],
+      "answer": 2,
+      "explain": "Bàn phím dùng để đưa dữ liệu vào máy tính. Màn hình, máy in, loa là thiết bị ra."
+    },
+    {
+      "topic": "Bài 2. Xử lí thông tin",
+      "level": 1,
+      "question": "Thiết bị nào sau đây là thiết bị ra?",
+      "options": [
+        "Chuột",
+        "Bàn phím",
+        "Máy quét",
+        "Máy in"
+      ],
+      "answer": 3,
+      "explain": "Máy in đưa kết quả xử lí ra giấy. Chuột, bàn phím, máy quét là thiết bị vào."
+    },
+    {
+      "topic": "Bài 2. Xử lí thông tin",
+      "level": 1,
+      "question": "Bộ xử lí trung tâm (CPU) thường được ví như bộ phận nào của con người?",
+      "options": [
+        "Bộ não",
+        "Đôi mắt",
+        "Đôi tay",
+        "Đôi chân"
+      ],
+      "answer": 0,
+      "explain": "CPU thực hiện việc xử lí thông tin và điều khiển máy tính nên được ví như bộ não."
+    },
+    {
+      "topic": "Bài 2. Xử lí thông tin",
+      "level": 2,
+      "question": "Bộ nhớ nào sau đây sẽ mất dữ liệu khi tắt máy tính?",
+      "options": [
+        "Ổ cứng",
+        "RAM",
+        "USB",
+        "Thẻ nhớ"
+      ],
+      "answer": 1,
+      "explain": "RAM là bộ nhớ tạm thời, dữ liệu trong RAM mất đi khi mất điện."
+    },
+    {
+      "topic": "Bài 2. Xử lí thông tin",
+      "level": 1,
+      "question": "Các hoạt động thu nhận, lưu trữ, xử lí và truyền thông tin được gọi chung là gì?",
+      "options": [
+        "Hoạt động giải trí",
+        "Hoạt động thông tin",
+        "Hoạt động thể thao",
+        "Hoạt động sản xuất"
+      ],
+      "answer": 1,
+      "explain": "Đó là các hoạt động thông tin."
+    },
+    {
+      "topic": "Bài 2. Xử lí thông tin",
+      "level": 1,
+      "question": "Thiết bị nào dùng để lưu trữ dữ liệu lâu dài trong máy tính?",
+      "options": [
+        "Màn hình",
+        "Chuột",
+        "Loa",
+        "Ổ đĩa cứng"
+      ],
+      "answer": 3,
+      "explain": "Ổ đĩa cứng là thiết bị lưu trữ, dữ liệu không mất khi tắt máy."
+    },
+    {
+      "topic": "Bài 2. Xử lí thông tin",
+      "level": 2,
+      "question": "Máy quét (scanner) thuộc loại thiết bị nào?",
+      "options": [
+        "Thiết bị vào",
+        "Thiết bị ra",
+        "Bộ nhớ trong",
+        "Bộ xử lí"
+      ],
+      "answer": 0,
+      "explain": "Máy quét đưa hình ảnh, văn bản vào máy tính nên là thiết bị vào."
+    },
+    {
+      "topic": "Bài 2. Xử lí thông tin",
+      "level": 2,
+      "question": "Micro (mi-crô) thuộc loại thiết bị nào?",
+      "options": [
+        "Thiết bị ra",
+        "Thiết bị lưu trữ",
+        "Thiết bị vào",
+        "Bộ xử lí"
+      ],
+      "answer": 2,
+      "explain": "Micro đưa âm thanh vào máy tính nên là thiết bị vào."
+    },
+    {
+      "topic": "Bài 3. Thông tin trong máy tính",
+      "level": 1,
+      "question": "Đơn vị nhỏ nhất dùng để đo lượng thông tin là gì?",
+      "options": [
+        "Byte",
+        "Bit",
+        "KB",
+        "MB"
+      ],
+      "answer": 1,
+      "explain": "Bit là đơn vị nhỏ nhất, chỉ có hai giá trị là 0 hoặc 1."
+    },
+    {
+      "topic": "Bài 3. Thông tin trong máy tính",
+      "level": 1,
+      "question": "1 byte bằng bao nhiêu bit?",
+      "options": [
+        "4",
+        "10",
+        "16",
+        "8"
+      ],
+      "answer": 3,
+      "explain": "1 byte = 8 bit."
+    },
+    {
+      "topic": "Bài 3. Thông tin trong máy tính",
+      "level": 2,
+      "question": "1 KB (kilôbai) bằng bao nhiêu byte?",
+      "options": [
+        "100 byte",
+        "1000 byte",
+        "1024 byte",
+        "8 byte"
+      ],
+      "answer": 2,
+      "explain": "1 KB = 1024 byte."
+    },
+    {
+      "topic": "Bài 3. Thông tin trong máy tính",
+      "level": 2,
+      "question": "Dãy đơn vị nào sau đây được sắp xếp theo thứ tự từ nhỏ đến lớn?",
+      "options": [
+        "Byte, KB, MB, GB",
+        "KB, Byte, MB, GB",
+        "Byte, MB, KB, GB",
+        "GB, MB, KB, Byte"
+      ],
+      "answer": 0,
+      "explain": "Thứ tự đúng là Byte, KB, MB, GB, mỗi đơn vị lớn gấp 1024 lần đơn vị liền trước."
+    },
+    {
+      "topic": "Bài 3. Thông tin trong máy tính",
+      "level": 1,
+      "question": "Trong máy tính, thông tin được biểu diễn bằng gì?",
+      "options": [
+        "Các chữ cái",
+        "Dãy bit gồm hai số 0 và 1",
+        "Các số từ 0 đến 9",
+        "Các hình ảnh"
+      ],
+      "answer": 1,
+      "explain": "Máy tính biểu diễn mọi loại thông tin dưới dạng dãy bit (0 và 1)."
+    },
+    {
+      "topic": "Bài 3. Thông tin trong máy tính",
+      "level": 1,
+      "question": "Máy tính có thể xử lí những dạng thông tin nào?",
+      "options": [
+        "Chỉ văn bản",
+        "Chỉ con số",
+        "Văn bản, con số, hình ảnh, âm thanh, video",
+        "Chỉ hình ảnh"
+      ],
+      "answer": 2,
+      "explain": "Máy tính xử lí được nhiều dạng thông tin sau khi chuyển chúng thành dãy bit."
+    },
+    {
+      "topic": "Bài 3. Thông tin trong máy tính",
+      "level": 2,
+      "question": "1 MB (mêgabai) bằng bao nhiêu KB?",
+      "options": [
+        "100 KB",
+        "1000 KB",
+        "1024 KB",
+        "8 KB"
+      ],
+      "answer": 2,
+      "explain": "1 MB = 1024 KB."
+    },
+    {
+      "topic": "Bài 3. Thông tin trong máy tính",
+      "level": 1,
+      "question": "Một bit có thể nhận bao nhiêu giá trị khác nhau?",
+      "options": [
+        "1 giá trị",
+        "2 giá trị (0 hoặc 1)",
+        "8 giá trị",
+        "10 giá trị"
+      ],
+      "answer": 1,
+      "explain": "Bit chỉ nhận một trong hai giá trị là 0 hoặc 1."
+    },
+    {
+      "topic": "Bài 3. Thông tin trong máy tính",
+      "level": 3,
+      "question": "Dung lượng nào sau đây lớn nhất?",
+      "options": [
+        "1 GB",
+        "500 MB",
+        "900 MB",
+        "1000 MB"
+      ],
+      "answer": 0,
+      "explain": "1 GB = 1024 MB, lớn hơn 1000 MB."
+    },
+    {
+      "topic": "Bài 4. Mạng máy tính",
+      "level": 1,
+      "question": "Mạng máy tính là gì?",
+      "options": [
+        "Một máy tính có màn hình lớn",
+        "Tập hợp các máy tính và thiết bị được kết nối để trao đổi dữ liệu và dùng chung tài nguyên",
+        "Một phần mềm soạn thảo văn bản",
+        "Một loại thiết bị lưu trữ"
+      ],
+      "answer": 1,
+      "explain": "Mạng máy tính kết nối các máy tính và thiết bị để trao đổi dữ liệu và dùng chung tài nguyên."
+    },
+    {
+      "topic": "Bài 4. Mạng máy tính",
+      "level": 1,
+      "question": "Cách kết nối nào sau đây là kết nối mạng không dây?",
+      "options": [
+        "Cáp quang",
+        "Cáp xoắn đôi",
+        "Wi-Fi",
+        "Cáp đồng trục"
+      ],
+      "answer": 2,
+      "explain": "Wi-Fi truyền dữ liệu bằng sóng vô tuyến, không cần dây cáp."
+    },
+    {
+      "topic": "Bài 4. Mạng máy tính",
+      "level": 1,
+      "question": "Lợi ích nào sau đây là của mạng máy tính?",
+      "options": [
+        "Giúp máy tính chạy nhanh gấp đôi",
+        "Dùng chung máy in và chia sẻ dữ liệu giữa các máy",
+        "Tự động sửa lỗi phần cứng",
+        "Giúp máy tính không bao giờ bị virus"
+      ],
+      "answer": 1,
+      "explain": "Mạng cho phép dùng chung thiết bị (như máy in) và chia sẻ dữ liệu giữa các máy."
+    },
+    {
+      "topic": "Bài 4. Mạng máy tính",
+      "level": 1,
+      "question": "Mạng máy tính gồm các thành phần chính nào?",
+      "options": [
+        "Thiết bị đầu cuối, thiết bị kết nối mạng, môi trường truyền dẫn",
+        "Chỉ gồm máy tính và máy in",
+        "Chỉ gồm dây cáp",
+        "Chỉ gồm phần mềm"
+      ],
+      "answer": 0,
+      "explain": "Mạng gồm thiết bị đầu cuối, thiết bị kết nối mạng và môi trường truyền dẫn (cùng phần mềm mạng)."
+    },
+    {
+      "topic": "Bài 4. Mạng máy tính",
+      "level": 2,
+      "question": "Điện thoại thông minh, máy tính xách tay khi nối mạng thuộc thành phần nào của mạng?",
+      "options": [
+        "Môi trường truyền dẫn",
+        "Thiết bị kết nối mạng",
+        "Thiết bị đầu cuối",
+        "Phần mềm mạng"
+      ],
+      "answer": 2,
+      "explain": "Các thiết bị người dùng trực tiếp sử dụng để truy cập mạng là thiết bị đầu cuối."
+    },
+    {
+      "topic": "Bài 4. Mạng máy tính",
+      "level": 2,
+      "question": "Thiết bị nào sau đây là thiết bị kết nối mạng?",
+      "options": [
+        "Bộ định tuyến (router)",
+        "Bàn phím",
+        "Máy quét",
+        "Loa"
+      ],
+      "answer": 0,
+      "explain": "Bộ định tuyến, bộ chuyển mạch là các thiết bị kết nối mạng."
+    },
+    {
+      "topic": "Bài 4. Mạng máy tính",
+      "level": 1,
+      "question": "Cáp quang thuộc loại môi trường truyền dẫn nào?",
+      "options": [
+        "Không dây",
+        "Có dây",
+        "Sóng vô tuyến",
+        "Hồng ngoại"
+      ],
+      "answer": 1,
+      "explain": "Cáp quang là môi trường truyền dẫn có dây."
+    },
+    {
+      "topic": "Bài 5. Internet",
+      "level": 1,
+      "question": "Internet là gì?",
+      "options": [
+        "Một phần mềm diệt virus",
+        "Một loại máy tính",
+        "Mạng máy tính toàn cầu kết nối hàng triệu máy tính và mạng trên thế giới",
+        "Một trình duyệt web"
+      ],
+      "answer": 2,
+      "explain": "Internet là mạng kết nối các mạng máy tính trên phạm vi toàn cầu."
+    },
+    {
+      "topic": "Bài 5. Internet",
+      "level": 2,
+      "question": "Đặc điểm nào sau đây KHÔNG đúng với Internet?",
+      "options": [
+        "Có phạm vi hoạt động toàn cầu",
+        "Thuộc sở hữu của một công ty duy nhất",
+        "Cung cấp nhiều dịch vụ như thư điện tử, tìm kiếm thông tin",
+        "Ai có thiết bị và kết nối cũng có thể tham gia"
+      ],
+      "answer": 1,
+      "explain": "Internet không thuộc sở hữu của riêng ai."
+    },
+    {
+      "topic": "Bài 5. Internet",
+      "level": 1,
+      "question": "Để máy tính kết nối Internet, em cần đăng kí dịch vụ với tổ chức nào?",
+      "options": [
+        "Nhà cung cấp dịch vụ Internet",
+        "Nhà sản xuất máy in",
+        "Cửa hàng bán bàn phím",
+        "Nhà xuất bản sách"
+      ],
+      "answer": 0,
+      "explain": "Cần đăng kí với nhà cung cấp dịch vụ Internet (ISP)."
+    },
+    {
+      "topic": "Bài 5. Internet",
+      "level": 1,
+      "question": "Hoạt động nào sau đây cần có kết nối Internet?",
+      "options": [
+        "Soạn văn bản bằng phần mềm đã cài sẵn",
+        "Vẽ tranh bằng Paint",
+        "Gọi video với bạn ở xa",
+        "Xem ảnh đã lưu trong máy"
+      ],
+      "answer": 2,
+      "explain": "Gọi video cần truyền dữ liệu qua Internet."
+    },
+    {
+      "topic": "Bài 5. Internet",
+      "level": 1,
+      "question": "Lợi ích nào sau đây là của Internet?",
+      "options": [
+        "Tự sửa lỗi phần cứng",
+        "Tăng dung lượng ổ cứng",
+        "Thay thế nguồn điện",
+        "Học tập và làm việc từ xa"
+      ],
+      "answer": 3,
+      "explain": "Internet giúp học tập, làm việc, giải trí và liên lạc từ xa."
+    },
+    {
+      "topic": "Bài 6. Mạng thông tin toàn cầu",
+      "level": 1,
+      "question": "Phần mềm nào sau đây là trình duyệt web?",
+      "options": [
+        "Microsoft Word",
+        "Paint",
+        "Google Chrome",
+        "Notepad"
+      ],
+      "answer": 2,
+      "explain": "Chrome, Edge, Firefox là các trình duyệt web dùng để truy cập trang web."
+    },
+    {
+      "topic": "Bài 6. Mạng thông tin toàn cầu",
+      "level": 2,
+      "question": "Khi nhấn vào một siêu liên kết (hyperlink) trên trang web, điều gì thường xảy ra?",
+      "options": [
+        "Máy tính bị tắt",
+        "Trang web bị xóa",
+        "Máy in bắt đầu in",
+        "Chuyển đến trang web hoặc nội dung khác được liên kết"
+      ],
+      "answer": 3,
+      "explain": "Siêu liên kết dẫn người dùng đến trang web hoặc nội dung khác."
+    },
+    {
+      "topic": "Bài 6. Mạng thông tin toàn cầu",
+      "level": 2,
+      "question": "World Wide Web (WWW) là gì?",
+      "options": [
+        "Một loại cáp mạng",
+        "Hệ thống các trang web được liên kết với nhau, truy cập qua Internet",
+        "Một phần mềm soạn thảo",
+        "Một thiết bị lưu trữ"
+      ],
+      "answer": 1,
+      "explain": "WWW (mạng thông tin toàn cầu) là hệ thống các trang web liên kết với nhau trên Internet."
+    },
+    {
+      "topic": "Bài 6. Mạng thông tin toàn cầu",
+      "level": 1,
+      "question": "Website là gì?",
+      "options": [
+        "Một tệp ảnh",
+        "Một thiết bị mạng",
+        "Một tập hợp các trang web có liên quan, truy cập qua một địa chỉ",
+        "Một loại virus"
+      ],
+      "answer": 2,
+      "explain": "Website là tập hợp các trang web liên quan đến nhau."
+    },
+    {
+      "topic": "Bài 6. Mạng thông tin toàn cầu",
+      "level": 1,
+      "question": "Địa chỉ trang web dùng để làm gì?",
+      "options": [
+        "Tăng tốc độ mạng",
+        "Xác định vị trí để truy cập đúng trang web",
+        "Bảo vệ máy tính khỏi virus",
+        "Lưu trữ dữ liệu"
+      ],
+      "answer": 1,
+      "explain": "Địa chỉ trang web giúp trình duyệt tìm đúng trang cần truy cập."
+    },
+    {
+      "topic": "Bài 6. Mạng thông tin toàn cầu",
+      "level": 2,
+      "question": "Trang chủ (home page) của một website là gì?",
+      "options": [
+        "Trang chỉ có quảng cáo",
+        "Trang cuối cùng của website",
+        "Trang bị lỗi",
+        "Trang web đầu tiên khi truy cập, có liên kết đến các trang khác"
+      ],
+      "answer": 3,
+      "explain": "Trang chủ là trang đầu tiên của website, thường có liên kết đến các trang khác."
+    },
+    {
+      "topic": "Bài 7. Tìm kiếm thông tin trên Internet",
+      "level": 1,
+      "question": "Công cụ giúp tìm kiếm thông tin trên Internet theo từ khóa được gọi là gì?",
+      "options": [
+        "Máy in",
+        "Bộ xử lí",
+        "Hệ điều hành",
+        "Máy tìm kiếm"
+      ],
+      "answer": 3,
+      "explain": "Máy tìm kiếm (ví dụ Google) giúp tìm thông tin trên Internet theo từ khóa."
+    },
+    {
+      "topic": "Bài 7. Tìm kiếm thông tin trên Internet",
+      "level": 1,
+      "question": "Từ khóa tìm kiếm là gì?",
+      "options": [
+        "Mật khẩu của tài khoản",
+        "Từ hoặc cụm từ liên quan đến nội dung cần tìm",
+        "Tên của máy tính",
+        "Địa chỉ nhà em"
+      ],
+      "answer": 1,
+      "explain": "Từ khóa là từ hoặc cụm từ mô tả nội dung cần tìm."
+    },
+    {
+      "topic": "Bài 7. Tìm kiếm thông tin trên Internet",
+      "level": 2,
+      "question": "Để kết quả tìm kiếm chính xác hơn, em nên làm gì?",
+      "options": [
+        "Gõ một chữ cái",
+        "Gõ nhiều từ không liên quan",
+        "Dùng từ khóa cụ thể, rõ ràng",
+        "Không dùng từ khóa"
+      ],
+      "answer": 2,
+      "explain": "Từ khóa cụ thể, rõ ràng giúp máy tìm kiếm trả về kết quả sát hơn."
+    },
+    {
+      "topic": "Bài 7. Tìm kiếm thông tin trên Internet",
+      "level": 2,
+      "question": "Sau khi tìm được thông tin trên Internet, em nên làm gì?",
+      "options": [
+        "Tin ngay mọi thông tin",
+        "Xem xét độ tin cậy của nguồn trước khi sử dụng",
+        "Chia sẻ ngay cho mọi người",
+        "Không cần đọc"
+      ],
+      "answer": 1,
+      "explain": "Không phải thông tin nào trên Internet cũng đúng, cần kiểm tra độ tin cậy."
+    },
+    {
+      "topic": "Bài 8. Thư điện tử",
+      "level": 1,
+      "question": "Dịch vụ nào cho phép gửi và nhận thư qua Internet?",
+      "options": [
+        "Thư điện tử (email)",
+        "Máy quét",
+        "Bộ nhớ RAM",
+        "Phần mềm vẽ"
+      ],
+      "answer": 0,
+      "explain": "Thư điện tử (email) dùng để gửi và nhận thư qua Internet."
+    },
+    {
+      "topic": "Bài 8. Thư điện tử",
+      "level": 2,
+      "question": "Địa chỉ thư điện tử có dạng nào?",
+      "options": [
+        "tên-người-dùng@tên-máy-chủ",
+        "www.tên-trang.com",
+        "Chỉ gồm các chữ số",
+        "Tên riêng không có ký tự đặc biệt"
+      ],
+      "answer": 0,
+      "explain": "Địa chỉ thư điện tử có dạng tên người dùng, ký tự @, rồi tên máy chủ thư."
+    },
+    {
+      "topic": "Bài 8. Thư điện tử",
+      "level": 1,
+      "question": "Ký tự nào bắt buộc có trong địa chỉ thư điện tử?",
+      "options": [
+        "#",
+        "$",
+        "@",
+        "%"
+      ],
+      "answer": 2,
+      "explain": "Ký tự @ ngăn cách tên người dùng và tên máy chủ thư."
+    },
+    {
+      "topic": "Bài 8. Thư điện tử",
+      "level": 1,
+      "question": "Muốn gửi kèm một tệp ảnh trong thư điện tử, em dùng chức năng nào?",
+      "options": [
+        "Xóa thư",
+        "Trả lời",
+        "Chuyển tiếp",
+        "Đính kèm tệp"
+      ],
+      "answer": 3,
+      "explain": "Chức năng đính kèm tệp cho phép gửi kèm ảnh, văn bản vào thư."
+    },
+    {
+      "topic": "Bài 8. Thư điện tử",
+      "level": 1,
+      "question": "Ưu điểm của thư điện tử so với thư truyền thống là gì?",
+      "options": [
+        "Gửi nhanh, chi phí thấp, gửi kèm được tệp",
+        "Phải dán tem",
+        "Chỉ gửi được trong cùng thành phố",
+        "Không gửi được hình ảnh"
+      ],
+      "answer": 0,
+      "explain": "Thư điện tử gửi nhanh, tiết kiệm và gửi kèm được nhiều loại tệp."
+    }
+  ]

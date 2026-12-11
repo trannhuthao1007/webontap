@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; margin: 0; background: #f3f5f9; color: #222; }
+header { background: #2b5fd9; color: #fff; padding: 16px; text-align: center; }
+main { max-width: 640px; margin: 24px auto; padding: 0 16px; }
+section { background: #fff; padding: 20px; border-radius: 12px; }
+button { font-size: 16px; padding: 12px 16px; margin: 6px 0; width: 100%;
+         border: 1px solid #ccd3e0; border-radius: 8px; background: #fff; cursor: pointer; text-align: left; }
+button:hover { background: #eef2ff; }
+button.correct { background: #d6f5dd; border-color: #2e9e4f; }
+button.wrong { background: #fbd9d9; border-color: #d33; }
+#btn-next, #btn-home { background: #2b5fd9; color: #fff; text-align: center; }
+#explain { color: #555; font-style: italic; }
+#btn-retry { background: #2b5fd9; color: #fff; text-align: center; }
+.back { width: auto; border: none; background: none; color: #2b5fd9; padding: 4px 0; margin: 0 0 8px; }
+.back:hover { background: none; text-decoration: underline; }
+#breadcrumb { color: #666; font-size: 14px; margin: 0 0 4px; }
+#timer { font-weight: 600; color: #2b5fd9; margin: 0 0 4px; }
+#timer.warning { color: #d33; }

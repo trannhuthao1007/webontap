@@ -1,0 +1,132 @@
+[
+    {
+      "topic": "Bài 1. Thông tin và dữ liệu",
+      "level": 1,
+      "question": "Phát biểu nào sau đây đúng?",
+      "options": [
+        "Dữ liệu là thông tin được lưu giữ trong máy tính",
+        "Thông tin chỉ tồn tại trong máy tính",
+        "Dữ liệu và thông tin hoàn toàn không liên quan",
+        "Thông tin chỉ gồm các con số"
+      ],
+      "answer": 0,
+      "explain": "Dữ liệu là thông tin được lưu giữ trong máy tính."
+    },
+    {
+      "topic": "Bài 1. Thông tin và dữ liệu",
+      "level": 1,
+      "question": "Tiếng chuông báo giờ vào lớp mang lại cho em điều gì?",
+      "options": [
+        "Một tệp văn bản",
+        "Dữ liệu trong ổ cứng",
+        "Thông tin về thời gian vào học",
+        "Một chương trình máy tính"
+      ],
+      "answer": 2,
+      "explain": "Tiếng chuông cho em biết đã đến giờ vào học, đó là thông tin."
+    },
+    {
+      "topic": "Bài 1. Thông tin và dữ liệu",
+      "level": 1,
+      "question": "Bức ảnh chụp lớp học thuộc dạng thông tin nào?",
+      "options": [
+        "Văn bản",
+        "Âm thanh",
+        "Hình ảnh",
+        "Con số"
+      ],
+      "answer": 2,
+      "explain": "Ảnh chụp là thông tin dạng hình ảnh."
+    },
+    {
+      "topic": "Bài 2. Xử lí thông tin",
+      "level": 1,
+      "question": "Trong ba bước xử lí thông tin (nhập, xử lí, xuất), bước nào nằm ở giữa?",
+      "options": [
+        "Nhập",
+        "Xuất",
+        "Lưu trữ",
+        "Xử lí"
+      ],
+      "answer": 3,
+      "explain": "Thứ tự là nhập, xử lí, xuất nên bước xử lí nằm ở giữa."
+    },
+    {
+      "topic": "Bài 2. Xử lí thông tin",
+      "level": 1,
+      "question": "Khi em gõ chữ lên bàn phím, bàn phím làm nhiệm vụ gì?",
+      "options": [
+        "Đưa thông tin vào máy tính",
+        "Hiển thị kết quả",
+        "Lưu trữ lâu dài",
+        "Xử lí thông tin"
+      ],
+      "answer": 0,
+      "explain": "Bàn phím là thiết bị vào, dùng để đưa thông tin vào máy tính."
+    },
+    {
+      "topic": "Bài 2. Xử lí thông tin",
+      "level": 1,
+      "question": "Kết quả xử lí hiển thị trên màn hình là loại thông tin nào?",
+      "options": [
+        "Thông tin vào",
+        "Thông tin ra",
+        "Chương trình",
+        "Thiết bị"
+      ],
+      "answer": 1,
+      "explain": "Kết quả máy tính đưa ra là thông tin ra (output)."
+    },
+    {
+      "topic": "Bài 2. Xử lí thông tin",
+      "level": 2,
+      "question": "Bộ phận nào của máy tính thực hiện việc xử lí thông tin?",
+      "options": [
+        "Màn hình",
+        "Loa",
+        "Bộ xử lí (CPU)",
+        "Chuột"
+      ],
+      "answer": 2,
+      "explain": "CPU là bộ xử lí trung tâm, thực hiện việc xử lí thông tin."
+    },
+    {
+      "topic": "Bài 3. Thông tin trong máy tính",
+      "level": 1,
+      "question": "Dãy bit 0101 có độ dài bao nhiêu bit?",
+      "options": [
+        "4",
+        "2",
+        "8",
+        "16"
+      ],
+      "answer": 0,
+      "explain": "Dãy 0101 gồm 4 kí hiệu nên dài 4 bit."
+    },
+    {
+      "topic": "Bài 3. Thông tin trong máy tính",
+      "level": 2,
+      "question": "Một tệp có dung lượng 2048 KB tương đương bao nhiêu MB?",
+      "options": [
+        "1 MB",
+        "2 MB",
+        "4 MB",
+        "20 MB"
+      ],
+      "answer": 1,
+      "explain": "1 MB = 1024 KB nên 2048 KB = 2 MB."
+    },
+    {
+      "topic": "Bài 3. Thông tin trong máy tính",
+      "level": 2,
+      "question": "2 byte bằng bao nhiêu bit?",
+      "options": [
+        "8",
+        "2",
+        "32",
+        "16"
+      ],
+      "answer": 3,
+      "explain": "1 byte = 8 bit nên 2 byte = 16 bit."
+    }
+  ]

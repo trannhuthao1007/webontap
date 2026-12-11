@@ -1,0 +1,26 @@
+[
+    {
+      "id": "tinhoc",
+      "name": "Tin học",
+      "grades": [
+        {
+          "id": "lop6",
+          "name": "Lớp 6",
+          "sets": [
+            {
+              "id": "ck1",
+              "name": "Ôn thi cuối kỳ 1",
+              "file": "data/tinhoc.json",
+              "minutes": 10
+            },
+            {
+              "id": "gk1",
+              "name": "Ôn thi giữa kỳ 1",
+              "file": "data/tinhoc-lop6-gk1.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+  
